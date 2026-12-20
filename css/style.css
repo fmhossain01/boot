@@ -1,0 +1,62 @@
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+}
+
+#cardsPart {
+    background: linear-gradient(135deg, #e8f5e9 0%, #e0f2f1 100%);
+}
+
+
+.custom-card {
+    background-color: #ffffff;
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(27, 94, 32, 0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.custom-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(27, 94, 32, 0.16);
+}
+
+
+.custom-card .card-title {
+    color: #1b4332;
+    font-weight: 700;
+}
+
+.custom-card .card-text {
+    color: #52796f;
+    font-size: 15px;
+}
+
+.custom-btn {
+    width: 155px;
+    background-color: #2d6a4f;
+    color: #ffffff;
+    border: none;
+    border-radius: 25px;
+    padding: 8px 0;
+    font-weight: 500;
+    transition: all linear 0.3s;
+}
+
+.custom-btn:hover {
+    background-color: #1b4332;
+    color: #ffffff;
+    transform: scale(1.03);
+}
+.carousel-inner img{
+    height: 500px;
+    object-fit: cover;
+    object-position: center;
+    -o-object-fit: contain;
+}
+.ti_c{
+    height: 140px !important;
+    width: 140px !important;
+}

@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nature Cards</title>
+    <!-- Bootstrap CSS Link -->
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+    <!-- Custom CSS Link -->
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body class="d-flex flex-column">
+
+    <!-- Navbar Section -->
+    <header id="navbar">
+        <nav class="navbar navbar-expand-lg bg-body-tertiary shadow-sm">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="#">NatureBrand</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Gallery</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Destinations</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">About</a>
+                        </li>
+                    </ul>
+                    <div class="d-flex">
+                        <a href="#" class="btn custom-btn">Contact</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+
+    <section id="slide" class="w-100 align-items-center">
+        <div id="carouselExampleIndicators" class="carousel slide">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+                    aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+                    aria-label="Slide 2"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+                    aria-label="Slide 3"></button>
+                <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="3"
+                    aria-label="Slide 4"></button>
+            </div>
+            <div class="carousel-inner min-vh-50">
+                <div class="carousel-item active">
+                    <img src="./images/slideOne.jpg" class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="./images/slideTwo.jpg" class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="./images/slideThree.jpg" class="d-block w-100" alt="...">
+                </div>
+                <div class="carousel-item">
+                    <img src="./images/slideFour.jpg" class="d-block w-100" alt="...">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+                data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Previous</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+                data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Next</span>
+            </button>
+        </div>
+
+    </section>
+    <!-- Cards Section -->
+    <section id="cardsPart" class="w-100 py-5 flex-grow-1 d-flex align-items-center">
+        <div class="container">
+            <div class="row g-4 justify-content-center">
+                <!-- Card 1 -->
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="card h-100 custom-card text-center">
+                        <img src="./images/imgOne.jpg" class="card-img-top" alt="Nature Image 1">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Nature Title 1</h5>
+                            <p class="card-text">Some quick example text to build on the card title and make up the
+                                bulk of the card’s content.</p>
+                            <a href="#" class="btn mt-auto align-self-center custom-btn">Go somewhere</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="card h-100 custom-card text-center">
+                        <img src="./images/imgTwo.jpg" class="card-img-top" alt="Nature Image 2">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Nature Title 2</h5>
+                            <p class="card-text">Some quick example text to build on the card title and make up the
+                                bulk of the card’s content.</p>
+                            <a href="#" class="btn mt-auto align-self-center custom-btn">Go somewhere</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="card h-100 custom-card text-center">
+                        <img src="./images/imgThree.jpg" class="card-img-top" alt="Nature Image 3">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Nature Title 3</h5>
+                            <p class="card-text">Some quick example text to build on the card title and make up the
+                                bulk of the card’s content.</p>
+                            <a href="#" class="btn mt-auto align-self-center custom-btn">Go somewhere</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div class="col-12 col-sm-6 col-lg-3">
+                    <div class="card h-100 custom-card text-center">
+                        <img src="./images/imgFour.jpg" class="card-img-top" alt="Nature Image 4">
+                        <div class="card-body d-flex flex-column">
+                            <h5 class="card-title">Nature Title 4</h5>
+                            <p class="card-text">Some quick example text to build on the card title and make up the
+                                bulk of the card’s content.</p>
+                            <a href="#" class="btn mt-auto align-self-center custom-btn">Go somewhere</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+     <section class="testimonial py-5 bg-light">
+        <div class="container">
+            <h2 class="text-center mb-5">What Our Clients Say</h2>
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <div class="card">
+                        <div class="card-body text-center custome">
+                            <img src="./images/tOne.jpg" class="rounded-circle mb-3 ti_c" alt="Client Avatar">
+                            <h5 class="card-title">John Doe</h5>
+                            <p class="card-text text-muted">CEO, Company Inc.</p>
+                            <p class="card-text">"Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis sed
+                                dapibus leo nec ornare diam."</p>
+                            <div class="text-warning">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-half"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card">
+                        <div class="card-body text-center">
+                            <img src="./images/tTwo.jpg" class="rounded-circle mb-3 ti_c" alt="Client Avatar">
+                            <h5 class="card-title">Jane Smith</h5>
+                            <p class="card-text text-muted">Marketing Director, Agency XYZ</p>
+                            <p class="card-text">"Sed ut perspiciatis unde omnis iste natus error sit voluptatem
+                                accusantium doloremque laudantium."</p>
+                            <div class="text-warning">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card">
+                        <div class="card-body text-center testimonail">
+                            <img src="./images/tThree.jpg" class="rounded-circle mb-3 ti_c" alt="Client Avatar">
+                            <h5 class="card-title">Mike Johnson</h5>
+                            <p class="card-text text-muted">Freelance Designer</p>
+                            <p class="card-text">"At vero eos et accusamus et iusto odio dignissimos ducimus qui
+                                blanditiis praesentium voluptatum."</p>
+                            <div class="text-warning">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card">
+                        <div class="card-body text-center testimonail">
+                            <img src="./images/tThree.jpg" class="rounded-circle mb-3 ti_c" alt="Client Avatar">
+                            <h5 class="card-title">Mike Johnson</h5>
+                            <p class="card-text text-muted">Freelance Designer</p>
+                            <p class="card-text">"At vero eos et accusamus et iusto odio dignissimos ducimus qui
+                                blanditiis praesentium voluptatum."</p>
+                            <div class="text-warning">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card">
+                        <div class="card-body text-center testimonail">
+                            <img src="./images/tThree.jpg" class="rounded-circle mb-3 ti_c" alt="Client Avatar">
+                            <h5 class="card-title">Mike Johnson</h5>
+                            <p class="card-text text-muted">Freelance Designer</p>
+                            <p class="card-text">"At vero eos et accusamus et iusto odio dignissimos ducimus qui
+                                blanditiis praesentium voluptatum."</p>
+                            <div class="text-warning">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <div class="card">
+                        <div class="card-body text-center testimonail">
+                            <img src="./images/tThree.jpg" class="rounded-circle mb-3 ti_c" alt="Client Avatar">
+                            <h5 class="card-title">Mike Johnson</h5>
+                            <p class="card-text text-muted">Freelance Designer</p>
+                            <p class="card-text">"At vero eos et accusamus et iusto odio dignissimos ducimus qui
+                                blanditiis praesentium voluptatum."</p>
+                            <div class="text-warning">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star"></i>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer class="bg-body-tertiary border-top mt-auto pt-5 pb-4">
+        <div class="container">
+            <div class="row gy-4">
+                <div class="col-6 col-md-2">
+                    <h5 class="fw-bold">Section</h5>
+                    <ul class="nav flex-column">
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Home</a></li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Features</a></li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Pricing</a></li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">FAQs</a></li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">About</a></li>
+                    </ul>
+                </div>
+
+
+                <div class="col-6 col-md-2">
+                    <h5 class="fw-bold">Section</h5>
+                    <ul class="nav flex-column">
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Home</a></li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Features</a></li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">Pricing</a></li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">FAQs</a></li>
+                        <li class="nav-item mb-2"><a href="#" class="nav-link p-0 text-body-secondary">About</a></li>
+                    </ul>
+                </div>
+
+                <div class="col-12 col-md-5 offset-md-1">
+                    <form>
+                        <h5 class="fw-bold">Subscribe to our newsletter</h5>
+                        <p class="text-body-secondary">Monthly digest of what's new and exciting from us.</p>
+                        <div class="d-flex flex-column flex-sm-row w-100 gap-2">
+                            <label for="newsletter1" class="visually-hidden">Email address</label>
+                            <input id="newsletter1" type="email" class="form-control" placeholder="Email address"
+                                required>
+                            <button class="btn custom-btn" type="submit">Subscribe</button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <div class="d-flex flex-column flex-sm-row justify-content-between align-items-center pt-4 mt-4 border-top">
+                <p class="mb-2 mb-sm-0 text-body-secondary">&copy; 2026 Company, Inc. All rights reserved.</p>
+                <ul class="list-unstyled d-flex mb-0">
+                    <li class="ms-3">
+                        <a class="link-body-emphasis" href="#" aria-label="Twitter">
+                            <svg xmlns="http://w3.org" width="22" height="22" fill="currentColor" viewBox="0 0 16 16">
+                                <path
+                                    d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z" />
+                            </svg>
+                        </a>
+                    </li>
+                    <li class="ms-3">
+                        <a class="link-body-emphasis" href="#" aria-label="Instagram">
+                            <svg xmlns="http://w3.org" width="22" height="22" fill="currentColor" viewBox="0 0 16 16">
+                            </svg>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="./js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
